@@ -437,15 +437,6 @@
 #         return False
 # prin(check_armstrong(153))
 
-#=============================================
-#POWER CALCULATOR:
-     
-        
-#======================================================
-#FIRST POWER OF 2 GREATER THAN N:
-                                                    #did not get
-
-
 #============================================================
 #GREATEST COMMON DIVISOR(GCD):
 
@@ -499,20 +490,16 @@
 
 # print(fibi(10))
 
-#========================================================================
-#DECIMAL TO BINARY STRING CONVERTER:
-
-
-
-
 #==========================================================================
 #FIND THE FIRST INDEX OF THE TARGET IN LIST:
 
-def find_first_index(items,target):
-    i=0
-    while i<len(items):
-        if items[i]==target:
-            return i
-        i+=1
-    return -1
-print(find_first_index(["a","b","c","a"],"b"))
+# def find_first_index(items,target):
+#     i=0
+#     while i<len(items):
+#         if items[i]==target:
+#             return i
+#         i+=1
+#     return -1
+# print(find_first_index(["a","b","c","a"],"b"))
+
+#============================================================================
