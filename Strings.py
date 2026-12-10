@@ -1,3 +1,5 @@
+#STRING PRACTICE PROGRAM:git add Loops.py Strings.py conditionalstatements.py withoutinbuiltfunctions.py
+
 #LENGTH OF STRING:
 
 # str=input("the string:")

@@ -1,3 +1,5 @@
+#PRACTICE PROGRAM:
+
 #REMAINDER OF THE GIVEN NUMBER:
 
 # a=int(input("a:"))
