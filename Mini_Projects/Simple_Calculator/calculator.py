@@ -12,11 +12,17 @@ match choice:
         result=a-b
         print(f"{a}{choice}{b}={result}")
     case'/':
-        result=a/b
-        print(f"{a}{choice}{b}={result}")
+        if b==0:
+            print("not divided by zero")
+        else:
+            result=a/b
+            print(f"{a}{choice}{b}={result}")
     case'%':
-        result=a%b
-        print(f"{a}{choice}{b}={result}")
+        if b==0:
+            print("cannot perform modulo with zero")
+        else:
+            result=a%b
+            print(f"{a}{choice}{b}={result}")
     case'*':
         result=a*b
         print(f"{a}{choice}{b}={result}")
